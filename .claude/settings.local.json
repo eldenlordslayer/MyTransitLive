@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npx expo install:*)",
+      "Bash(npx:*)",
+      "mcp__context7__resolve-library-id",
+      "mcp__context7__get-library-docs",
+      "mcp__playwright__browser_navigate",
+      "mcp__playwright__browser_install",
+      "WebSearch",
+      "WebFetch(domain:www.myrapid.com.my)",
+      "WebFetch(domain:twitter.com)",
+      "WebFetch(domain:developer.data.gov.my)",
+      "WebFetch(domain:x.com)",
+      "WebFetch(domain:data.gov.my)",
+      "Bash(dir:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "context7"
+  ]
+}
